@@ -1,12 +1,13 @@
 name: Easy Pass
 
 on:
-  workflow_dispatch
+  workflow_dispatch:
+  push:
+    branches: [ master ]
 
 jobs:
   example-job:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     steps:
-      - run: echo "Hello"
-      - name: Force Failure
-        run: exit 1
+      - run: echo "Hello from Testing-CI-Panel!"
+      - run: echo "Pipeline is working."

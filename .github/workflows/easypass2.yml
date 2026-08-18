@@ -1,12 +1,12 @@
 name: Easy Pass 2
 
 on:
-  workflow_dispatch
+  workflow_dispatch:
 
 jobs:
   example-job:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     steps:
-      - run: echo "Hello"
-      - name: Force Failure
-        run: exit 1
+      - uses: actions/checkout@v4
+      - run: echo "Repository checked out successfully"
+      - run: ls src/
