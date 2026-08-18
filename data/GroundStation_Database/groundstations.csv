@@ -1,0 +1,7 @@
+Name,Latitude_deg,Longitude_deg,Altitude_km,Antenna_Gain_dBi,MinElevation_deg
+KennedySpaceCenter,28.5,-80.6,0,35,5
+Goldstone,35.4,-116.9,1.0,70,10
+Canberra,-35.4,148.9,0.6,70,10
+Madrid,40.4,-3.7,0.8,70,10
+Svalbard,78.2,15.4,0.5,13,5
+Singapore,1.3,103.8,0.0,20,5

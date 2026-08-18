@@ -1,0 +1,14 @@
+# Source files
+*.m linguist-language=MATLAB
+*.c linguist-language=C
+
+# Binary files
+*.mat binary
+*.mlx binary
+*.mdl binary
+*.slx binary
+*.p binary
+*.mex* binary
+*.fig binary
+*.mlapp binary
+*.mltbx binary

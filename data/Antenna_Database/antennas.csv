@@ -1,0 +1,6 @@
+Name,Gain_dBi,Frequency_GHz,Beamwidth_deg,Type
+Patch_Sband,6,2.2,90,Patch
+Helix_Sband,12,2.2,40,Helix
+Parabolic_Xband,35,8.4,2,Parabolic
+Horn_Kaband,25,26.5,5,Horn
+Dipole_UHF,2,0.4,120,Dipole

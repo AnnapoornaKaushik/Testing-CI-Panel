@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deployment-project plugin="plugin.toolbox" plugin-version="1.0">
+  <configuration build-checksum="" file="SpaceMission.prj" location="" name="Common Aerospace Functions" target="target.toolbox" target-name="Package Toolbox">
+    <param.appname>Common Aerospace Functions</param.appname>
+    <param.authnamewatermark>Annapoorna Kaushik</param.authnamewatermark>
+    <param.email>akaushik@mathworks.com</param.email>
+    <param.company>The MathWorks</param.company>
+    <param.summary>Common functionalities for aerospace applications</param.summary>
+    <param.description>This toolbox provides common functionalities needed and used in aerospace applications including orbital mechanics, attitude control, power analysis, and communication link budgets.</param.description>
+    <param.screenshot />
+    <param.version>1.0</param.version>
+    <param.output>${PROJECT_ROOT}/Common Aerospace Functions.mltbx</param.output>
+    <param.products.name>
+      <item>MATLAB</item>
+    </param.products.name>
+    <param.platforms>
+      <item>win64</item>
+      <item>maci64</item>
+      <item>glnxa64</item>
+    </param.platforms>
+    <param.exclude.filters>*.git*
+*.buildtool*
+*.asv</param.exclude.filters>
+    <fileset.rootdir>
+      <file>${PROJECT_ROOT}</file>
+    </fileset.rootdir>
+    <fileset.rootfiles>
+      <file>${PROJECT_ROOT}/src</file>
+      <file>${PROJECT_ROOT}/examples</file>
+      <file>${PROJECT_ROOT}/external</file>
+      <file>${PROJECT_ROOT}/data</file>
+    </fileset.rootfiles>
+    <build-deliverables>
+      <file location="${PROJECT_ROOT}" name="Common Aerospace Functions.mltbx" optional="false" />
+    </build-deliverables>
+  </configuration>
+</deployment-project>
